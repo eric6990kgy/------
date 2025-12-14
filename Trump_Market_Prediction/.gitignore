@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables (Critical security)
+.env
+.venv
+env/
+venv/
+
+# IDE settings
+.vscode/
+.idea/
